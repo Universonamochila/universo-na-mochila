@@ -1,0 +1,61 @@
+name: Postar Vídeos (Instagram Reels + YouTube Shorts)
+
+on:
+  schedule:
+    # Horários em UTC (BRT = UTC-3):
+    # 11:30 BRT = 14:30 UTC
+    # 17:30 BRT = 20:30 UTC
+    # 20:30 BRT = 23:30 UTC
+    - cron: "30 14 * * *"
+    - cron: "30 20 * * *"
+    - cron: "30 23 * * *"
+  workflow_dispatch:
+    inputs:
+      platform:
+        description: "Plataforma alvo (both, youtube, instagram)"
+        required: true
+        default: "both"
+      dry_run:
+        description: "Simular sem publicar (true/false)"
+        required: true
+        default: "false"
+
+permissions:
+  contents: write
+
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Setup Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+
+      - name: Install FFmpeg and Python dependencies
+        run: |
+          sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg
+          pip install --quiet -r requirements.txt
+
+      - name: Run daily publisher
+        env:
+          TARGET_PLATFORM: ${{ github.event.inputs.platform || 'both' }}
+          DRY_RUN: ${{ github.event.inputs.dry_run || 'false' }}
+          ADD_WATERMARK: "true"
+          YOUTUBE_CLIENT_ID: ${{ secrets.YOUTUBE_CLIENT_ID }}
+          YOUTUBE_CLIENT_SECRET: ${{ secrets.YOUTUBE_CLIENT_SECRET }}
+          YOUTUBE_REFRESH_TOKEN: ${{ secrets.YOUTUBE_REFRESH_TOKEN }}
+          IG_USER_ID: ${{ secrets.IG_USER_ID }}
+          IG_ACCESS_TOKEN: ${{ secrets.IG_ACCESS_TOKEN }}
+        run: python scripts/post_daily.py
+
+      - name: Save posted log back to repo
+        run: |
+          git config user.name "Universo na Mochila Bot"
+          git config user.email "universonamochila@gmail.com"
+          git add data/posted.json
+          git diff --staged --quiet || git commit -m "chore: registrar vídeo publicado automaticamente"
+          git push
