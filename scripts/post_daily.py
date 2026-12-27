@@ -192,11 +192,12 @@ def post_to_youtube(video_path: Path, title: str, description: str, tags: list[s
 
 
 def post_to_instagram(video_url: str, caption: str) -> str:
-    """Publica o vídeo como Reel via Instagram API (Instagram Login ou Graph API)."""
+    """Publica o vídeo como Reel via Instagram API (Graph API ou Instagram Login)."""
     ig_user_id = os.environ["IG_USER_ID"]
     ig_token = os.environ["IG_ACCESS_TOKEN"]
     api_version = os.environ.get("META_API_VERSION", "v22.0")
-    api_host = os.environ.get("META_API_HOST", "https://graph.instagram.com")
+    default_host = "https://graph.instagram.com" if ig_token.startswith("IG") else "https://graph.facebook.com"
+    api_host = os.environ.get("META_API_HOST", default_host)
     base = f"{api_host}/{api_version}"
 
     # 1) Cria container de mídia REELS
