@@ -1,0 +1,60 @@
+{
+  "brand": {
+    "name": "Universo na Mochila",
+    "instagram_handle": "@uniiversonamochila",
+    "youtube_handle": "@universonamochila7143",
+    "timezone": "America/Sao_Paulo"
+  },
+  "weekly_schedule": {
+    "0": {
+      "day_name": "Segunda-feira",
+      "theme": "Ciência e Como Funciona",
+      "categories": ["Ciência e Como Funciona", "Ciência e Espaço"]
+    },
+    "1": {
+      "day_name": "Terça-feira",
+      "theme": "Animais e Natureza",
+      "categories": ["Animais", "Plantas e Alimentos"]
+    },
+    "2": {
+      "day_name": "Quarta-feira",
+      "theme": "Histórias Curiosas e História",
+      "categories": ["Histórias Curiosas", "Guerra e História"]
+    },
+    "3": {
+      "day_name": "Quinta-feira",
+      "theme": "Espaço e Outros Mundos",
+      "categories": ["Ciência e Espaço", "E Se... e Outros Mundos"]
+    },
+    "4": {
+      "day_name": "Sexta-feira",
+      "theme": "Corpo Humano, Saúde e Mente",
+      "categories": ["Corpo Humano", "Saúde e Segurança", "Psicologia"]
+    },
+    "5": {
+      "day_name": "Sábado",
+      "theme": "Geografia e Curiosidades do Mundo",
+      "categories": ["Geografia", "Histórias Curiosas"]
+    },
+    "6": {
+      "day_name": "Domingo",
+      "theme": "Mix Universo na Mochila",
+      "categories": ["Histórias Curiosas", "Ciência e Como Funciona", "Animais", "Ciência e Espaço"]
+    }
+  },
+  "engagement_ctas": [
+    "💬 Você já sabia disso? Conta aqui nos comentários!",
+    "🚀 Manda esse vídeo pra alguém que vai ficar surpreso!",
+    "🧠 De 0 a 10, quanto você achou isso interessante? Comenta aí!",
+    "🎒 Salva esse vídeo para não esquecer e segue o @uniiversonamochila!",
+    "👀 Qual assunto você quer ver amanhã aqui no Universo na Mochila?"
+  ],
+  "default_hashtags": [
+    "#universonamochila",
+    "#curiosidades",
+    "#ciencia",
+    "#voceSabia",
+    "#conhecimento",
+    "#fatoscuriosos"
+  ]
+}
