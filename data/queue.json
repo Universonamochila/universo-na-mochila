@@ -1,51 +1,350 @@
 [
-  {
-    "id": "f5feb3327e",
-    "category": "Ciência e Como Funciona",
-    "title": "O pó azul que brilhava em Goiânia",
-    "caption": "O pó brilhava azul no escuro, e ninguém sabia o que era ☢️\n\nGoiânia, 1987: um aparelho de radioterapia largado numa clínica abandonada foi parar num ferro velho. Dentro dele tinha Césio 137, e o dono mostrou o brilho pra família e pros amigos.\n\nVocê lembra dessa época ou só ouviu falar? Conta aqui o que sabia dessa história.\n\n#césio137 #goiânia #históriadobrasil #ciência",
-    "video_url": "https://github.com/Universonamochila/universo-na-mochila/releases/download/lote-01/f5feb3327e.mp4"
-  },
-  {
-    "id": "5d1852e69c",
-    "category": "Animais",
-    "title": "O vaga-lume não é celular",
-    "caption": "Pediram pra ele desligar o celular no cinema, mas era o bumbum 😂\n\nO vaga-lume explica de onde vem essa luz que não queima e por que fica piscando no escuro. Spoiler: tem namorada no meio.\n\nQuando foi a última vez que você viu um vaga-lume de verdade?\n\n#vagalume #animais #natureza #curiosidades",
-    "video_url": "https://github.com/Universonamochila/universo-na-mochila/releases/download/lote-01/5d1852e69c.mp4"
-  },
-  {
-    "id": "71b59ea30b",
-    "category": "Histórias Curiosas",
-    "title": "Não abra a porta",
-    "caption": "Chegou mensagem do próprio número dele: não abre a porta 🚪\n\nTrês segundos depois, alguém bateu. No olho mágico, um entregador sorrindo com uma caixa. Ele tentou ligar pra polícia, e quem atendeu foi a última voz que ele esperava.\n\nVocê abriria ou ficava quietinho no escuro?\n\n#terror #suspense #históriadeterror #mistério",
-    "video_url": "https://github.com/Universonamochila/universo-na-mochila/releases/download/lote-01/71b59ea30b.mp4"
-  },
-  {
-    "id": "f12ab13815",
-    "category": "Ciência e Espaço",
-    "title": "O Maior Planeta Já Encontrado no Universo",
-    "caption": "🪐 O maior planeta já encontrado pode nem ser um planeta\n\nJúpiter parece enorme, mas existe um monstro de até 76 terras de largura, que ainda nem terminou de nascer. Tem outro que é menos denso que marshmallow.\n\nQual desses você queria ver de perto? Comenta.\n\n#universo #planetas #astronomia #ciencia",
-    "video_url": "https://github.com/Universonamochila/universo-na-mochila/releases/download/lote-01/f12ab13815.mp4"
-  },
-  {
-    "id": "188cae94e3",
-    "category": "Corpo Humano",
-    "title": "O choque no cotovelo é o osso?",
-    "caption": "Aquele choque no cotovelo não tem nada a ver com o osso ⚡\n\nTem um nervo passando logo debaixo da pele, quase sem proteção. Bateu ali, ele fica espremido e o choque desce até o dedo mínimo.\n\nMarca aquele amigo que bate o cotovelo em toda quina que existe.\n\n#corpohumano #cotovelo #ciência #curiosidades",
-    "video_url": "https://github.com/Universonamochila/universo-na-mochila/releases/download/lote-01/188cae94e3.mp4"
-  },
-  {
-    "id": "60a79c59c6",
-    "category": "Geografia",
-    "title": "Você senta nos EUA e o show é no Canadá",
-    "caption": "🎭 Você senta nos EUA e o show acontece no Canadá\n\nExiste um teatro em cima da fronteira dos dois países. O palco fica de um lado, parte da plateia do outro, e cada pessoa entra pela porta do seu país.\n\nEm qual lado você sentaria? Escolhe nos comentários.\n\n#teatro #fronteira #canada #curiosidades",
-    "video_url": "https://github.com/Universonamochila/universo-na-mochila/releases/download/lote-01/60a79c59c6.mp4"
-  },
-  {
-    "id": "432b364f5d",
-    "category": "E Se... e Outros Mundos",
-    "title": "E se você parasse de dormir?",
-    "caption": "Com 72 horas acordado, você pode ver coisa que nem existe 😵\n\nPrimeiro a atenção despenca, depois o cérebro começa a cochilar sem te avisar. E isso é só a metade do caminho até os 7 dias sem dormir.\n\nQual foi o seu recorde acordado, e por qual motivo?\n\n#sono #insônia #cérebro #curiosidades",
-    "video_url": "https://github.com/Universonamochila/universo-na-mochila/releases/download/lote-01/432b364f5d.mp4"
-  }
+    {
+        "value":  [
+                      {
+                          "id":  "f5feb3327e",
+                          "category":  "Ciência e Como Funciona",
+                          "title":  "O pó azul que brilhava em Goiânia",
+                          "caption":  "O pó brilhava azul no escuro, e ninguém sabia o que era ☢️\n\nGoiânia, 1987: um aparelho de radioterapia largado numa clínica abandonada foi parar num ferro velho. Dentro dele tinha Césio 137, e o dono mostrou o brilho pra família e pros amigos.\n\nVocê lembra dessa época ou só ouviu falar? Conta aqui o que sabia dessa história.\n\n#césio137 #goiânia #históriadobrasil #ciência",
+                          "video_url":  "https://github.com/Universonamochila/universo-na-mochila/releases/download/lote-01/f5feb3327e.mp4"
+                      },
+                      {
+                          "id":  "5d1852e69c",
+                          "category":  "Animais",
+                          "title":  "O vaga-lume não é celular",
+                          "caption":  "Pediram pra ele desligar o celular no cinema, mas era o bumbum 😂\n\nO vaga-lume explica de onde vem essa luz que não queima e por que fica piscando no escuro. Spoiler: tem namorada no meio.\n\nQuando foi a última vez que você viu um vaga-lume de verdade?\n\n#vagalume #animais #natureza #curiosidades",
+                          "video_url":  "https://github.com/Universonamochila/universo-na-mochila/releases/download/lote-01/5d1852e69c.mp4"
+                      },
+                      {
+                          "id":  "71b59ea30b",
+                          "category":  "Histórias Curiosas",
+                          "title":  "Não abra a porta",
+                          "caption":  "Chegou mensagem do próprio número dele: não abre a porta 🚪\n\nTrês segundos depois, alguém bateu. No olho mágico, um entregador sorrindo com uma caixa. Ele tentou ligar pra polícia, e quem atendeu foi a última voz que ele esperava.\n\nVocê abriria ou ficava quietinho no escuro?\n\n#terror #suspense #históriadeterror #mistério",
+                          "video_url":  "https://github.com/Universonamochila/universo-na-mochila/releases/download/lote-01/71b59ea30b.mp4"
+                      },
+                      {
+                          "id":  "f12ab13815",
+                          "category":  "Ciência e Espaço",
+                          "title":  "O Maior Planeta Já Encontrado no Universo",
+                          "caption":  "🪐 O maior planeta já encontrado pode nem ser um planeta\n\nJúpiter parece enorme, mas existe um monstro de até 76 terras de largura, que ainda nem terminou de nascer. Tem outro que é menos denso que marshmallow.\n\nQual desses você queria ver de perto? Comenta.\n\n#universo #planetas #astronomia #ciencia",
+                          "video_url":  "https://github.com/Universonamochila/universo-na-mochila/releases/download/lote-01/f12ab13815.mp4"
+                      },
+                      {
+                          "id":  "188cae94e3",
+                          "category":  "Corpo Humano",
+                          "title":  "O choque no cotovelo é o osso?",
+                          "caption":  "Aquele choque no cotovelo não tem nada a ver com o osso ⚡\n\nTem um nervo passando logo debaixo da pele, quase sem proteção. Bateu ali, ele fica espremido e o choque desce até o dedo mínimo.\n\nMarca aquele amigo que bate o cotovelo em toda quina que existe.\n\n#corpohumano #cotovelo #ciência #curiosidades",
+                          "video_url":  "https://github.com/Universonamochila/universo-na-mochila/releases/download/lote-01/188cae94e3.mp4"
+                      },
+                      {
+                          "id":  "60a79c59c6",
+                          "category":  "Geografia",
+                          "title":  "Você senta nos EUA e o show é no Canadá",
+                          "caption":  "🎭 Você senta nos EUA e o show acontece no Canadá\n\nExiste um teatro em cima da fronteira dos dois países. O palco fica de um lado, parte da plateia do outro, e cada pessoa entra pela porta do seu país.\n\nEm qual lado você sentaria? Escolhe nos comentários.\n\n#teatro #fronteira #canada #curiosidades",
+                          "video_url":  "https://github.com/Universonamochila/universo-na-mochila/releases/download/lote-01/60a79c59c6.mp4"
+                      },
+                      {
+                          "id":  "432b364f5d",
+                          "category":  "E Se... e Outros Mundos",
+                          "title":  "E se você parasse de dormir?",
+                          "caption":  "Com 72 horas acordado, você pode ver coisa que nem existe 😵\n\nPrimeiro a atenção despenca, depois o cérebro começa a cochilar sem te avisar. E isso é só a metade do caminho até os 7 dias sem dormir.\n\nQual foi o seu recorde acordado, e por qual motivo?\n\n#sono #insônia #cérebro #curiosidades",
+                          "video_url":  "https://github.com/Universonamochila/universo-na-mochila/releases/download/lote-01/432b364f5d.mp4"
+                      }
+                  ],
+        "Count":  7
+    },
+    {
+        "id":  "a90cd5e364",
+        "category":  "Ciência e Como Funciona",
+        "title":  "Por que o gelo boia na água? 🧊",
+        "caption":  "Se o gelo afundasse, os peixes do lago estariam em apuros 🧊\n\nMuita gente acha que ele boia por causa do ar preso, e não é. A água, quando congela, se arruma ocupando mais espaço e fica mais leve.\n\nVocê errou essa também? Conta o que te ensinaram na escola.\n\n#gelo #água #física #curiosidades",
+        "video_url":  "https://github.com/Universonamochila/universo-na-mochila/releases/download/lote-02/a90cd5e364.mp4"
+    },
+    {
+        "id":  "f48b31524e",
+        "category":  "Ciência e Como Funciona",
+        "title":  "Por que a viga de aço tem forma de I 🏗️",
+        "caption":  "Essa viga tem formato de I, e não é por estilo 🏗️\n\nQuando ela verga, quem sofre é a parte de cima e a de baixo. O meio quase não trabalha, então o aço vai pra onde faz falta.\n\nManda pra aquele amigo que faz engenharia ou que vive palpitando em obra.\n\n#engenharia #construçãocivil #física #obra",
+        "video_url":  "https://github.com/Universonamochila/universo-na-mochila/releases/download/lote-02/f48b31524e.mp4"
+    },
+    {
+        "id":  "27c8b36138",
+        "category":  "Ciência e Como Funciona",
+        "title":  "A arruela que comprava refrigerante 🪙",
+        "caption":  "Teve uma época em que uma arruela pagava o refrigerante 🥤\n\nAs primeiras máquinas só olhavam tamanho e peso da moeda. Passava botão, passava ficha de chumbo, até os engenheiros darem um jeito na malandragem.\n\nConfessa: você já tentou enganar uma máquina dessas?\n\n#refrigerante #moeda #invenções #curiosidades",
+        "video_url":  "https://github.com/Universonamochila/universo-na-mochila/releases/download/lote-02/27c8b36138.mp4"
+    },
+    {
+        "id":  "87e01ba48c",
+        "category":  "Ciência e Como Funciona",
+        "title":  "A ponta da trena é frouxa de propósito 📏",
+        "caption":  "Sua trena não veio com defeito, a ponta é frouxa de propósito 📏\n\nEla anda um tiquinho pra frente e pra trás, exatamente a grossura do ganchinho. É isso que deixa a medida certa tanto puxando quanto empurrando.\n\nAvisa aquele tio que já tentou consertar com martelo.\n\n#trena #ferramentas #marcenaria #dicas",
+        "video_url":  "https://github.com/Universonamochila/universo-na-mochila/releases/download/lote-02/87e01ba48c.mp4"
+    },
+    {
+        "id":  "01ef2bc59f",
+        "category":  "Ciência e Como Funciona",
+        "title":  "Como a bomba sabe que o tanque encheu ⛽",
+        "caption":  "Como a bomba sabe a hora certa de parar? ⛽\n\nNão tem sensor eletrônico nenhum ali. É um furinho na ponta do bico, um pouco de ar e uma mola. Quando a gasolina cobre o furo, clac.\n\nNa próxima vez no posto, repara no bico e conta se achou o furinho.\n\n#postodegasolina #carro #mecânica #curiosidades",
+        "video_url":  "https://github.com/Universonamochila/universo-na-mochila/releases/download/lote-02/01ef2bc59f.mp4"
+    },
+    {
+        "id":  "f965276b4f",
+        "category":  "Ciência e Como Funciona",
+        "title":  "Veneza está em cima de madeira podre? 🪵🇮🇹",
+        "caption":  "Veneza está de pé em cima de milhões de estacas de madeira 🪵\n\nFicam enfiadas na lama, debaixo d\u0027água, há séculos. E o que parece o pior lugar pra uma madeira é justamente o que ajuda ela a não apodrecer como no quintal.\n\nVocê moraria lá sabendo disso? Marca sua companhia de viagem.\n\n#veneza #itália #engenharia #curiosidades",
+        "video_url":  "https://github.com/Universonamochila/universo-na-mochila/releases/download/lote-02/f965276b4f.mp4"
+    },
+    {
+        "id":  "70fa72aaa2",
+        "category":  "Animais",
+        "title":  "A coruja não mexe os olhos 🦉",
+        "caption":  "A coruja não consegue olhar de lado, então gira a cabeça inteira 🦉\n\nOs olhos dela têm forma de tubo e ficam presos no crânio. Aí o pescoço compensa com uns 270 graus de giro, e o corpo tem um jeito esperto de não faltar sangue no cérebro.\n\nManda pra quem torce o pescoço pra ver a vida do vizinho.\n\n#coruja #animais #aves #natureza",
+        "video_url":  "https://github.com/Universonamochila/universo-na-mochila/releases/download/lote-02/70fa72aaa2.mp4"
+    },
+    {
+        "id":  "a59ab77271",
+        "category":  "Animais",
+        "title":  "A minhoca cortada não vira duas (o Lorota não acredita) 😳🪱",
+        "caption":  "Cortar a minhoca no meio não faz nascer outra 🪱\n\nTodo mundo cresceu ouvindo que viram duas. Na horta, a história é outra: um lado até pode refazer o rabinho, o outro não tem boca nem cérebro pra continuar.\n\nMarca quem fazia essa experiência no quintal quando era criança.\n\n#minhoca #horta #animais #mitosouverdades",
+        "video_url":  "https://github.com/Universonamochila/universo-na-mochila/releases/download/lote-02/a59ab77271.mp4"
+    },
+    {
+        "id":  "9984e91cb2",
+        "category":  "Animais",
+        "title":  "O tatu-bola não é bola (o Lorota não acredita) 😳⚽",
+        "caption":  "Quase chutaram ele pro gol, mas a bola tinha focinho ⚽\n\nO tatu-bola explica por que se fecha inteirinho e por que os outros tatus não conseguem. Faz sentido ter virado mascote da Copa no Brasil.\n\nColocaria ele no gol ou no ataque do seu time?\n\n#tatubola #animaisdobrasil #futebol #natureza",
+        "video_url":  "https://github.com/Universonamochila/universo-na-mochila/releases/download/lote-02/9984e91cb2.mp4"
+    },
+    {
+        "id":  "e121178267",
+        "category":  "Animais",
+        "title":  "A lesma que anda na lâmina 🐌🪒",
+        "caption":  "A lesma passeia em cima da lâmina e sai inteirinha 🐌\n\nA gosma dela cola e escorrega ao mesmo tempo, e forma uma camada entre o corpinho e o fio. Parece truque, é só lesma sendo lesma.\n\nDeu agonia ou você assistiria de novo?\n\n#lesma #animais #natureza #curiosidades",
+        "video_url":  "https://github.com/Universonamochila/universo-na-mochila/releases/download/lote-02/e121178267.mp4"
+    },
+    {
+        "id":  "c2983a2130",
+        "category":  "Animais",
+        "title":  "O olho do gato não acende no escuro 🐱",
+        "caption":  "Olho de gato brilhando no corredor escuro tem explicação 🐱\n\nNão tem luz nenhuma lá dentro. Existe uma camada que funciona como espelho e devolve a luz que entrou, e é por isso que ele enxerga melhor no escuro.\n\nO seu gato brilha de que cor: verde, amarelo ou outra?\n\n#gato #gatos #animais #curiosidades",
+        "video_url":  "https://github.com/Universonamochila/universo-na-mochila/releases/download/lote-02/c2983a2130.mp4"
+    },
+    {
+        "id":  "71562cf303",
+        "category":  "Animais",
+        "title":  "O tubarão que morde em círculos 🦈⭕",
+        "caption":  "Esse tubarão pequeno já deixou marca até em submarino 🦈\n\nEle tem uns 50 centímetros, gruda feito ventosa, gira o corpo e sai com uma rodela perfeita de carne. Baleia e atum conhecem bem a mordida.\n\nDá mais medo um tubarão gigante ou um desses, que ninguém vê chegando?\n\n#tubarão #oceano #animais #curiosidades",
+        "video_url":  "https://github.com/Universonamochila/universo-na-mochila/releases/download/lote-02/71562cf303.mp4"
+    },
+    {
+        "id":  "c41db5d59c",
+        "category":  "Histórias Curiosas",
+        "title":  "Esse homem sempre compra duas cervejas",
+        "caption":  "Toda meia-noite ele pede duas cervejas e só bebe uma 🍺\n\nA outra fica no balcão e ninguém pode encostar. O bar nunca perguntou nada, até um bêbado tentar pegar o copo e ouvir o motivo.\n\nPra quem você deixaria um copo cheio no balcão?\n\n#irmãos #saudade #histórias #emocionante",
+        "video_url":  "https://github.com/Universonamochila/universo-na-mochila/releases/download/lote-02/c41db5d59c.mp4"
+    },
+    {
+        "id":  "9723d888ef",
+        "category":  "Histórias Curiosas",
+        "title":  "Esse cara plantou uma floresta",
+        "caption":  "Era só um banco de areia, e hoje mora tigre ali 🌳\n\nEm 1979, um garoto de 16 anos plantou 20 mudas. Depois acordou às 3 da manhã todo santo dia, por décadas, e ninguém sabia. A mata dele ficou maior que o Central Park.\n\nMarca alguém que você chamaria pra plantar a primeira muda.\n\n#floresta #natureza #meioambiente #históriareal",
+        "video_url":  "https://github.com/Universonamochila/universo-na-mochila/releases/download/lote-02/9723d888ef.mp4"
+    },
+    {
+        "id":  "403d1d754d",
+        "category":  "Histórias Curiosas",
+        "title":  "Esse lago esconde um segredo",
+        "caption":  "Tinha uma luz acesa no fundo do lago, e ninguém tinha coragem de mergulhar 🌊\n\nPrimeiro foi só um brilho amarelo. Depois, uma buzina distante. Na terceira noite ele desceu com uma lanterna e achou uma coisa que esperava por ele havia 20 anos.\n\nVocê teria mergulhado ou remava de volta?\n\n#mistério #suspense #históriadeterror #lago",
+        "video_url":  "https://github.com/Universonamochila/universo-na-mochila/releases/download/lote-02/403d1d754d.mp4"
+    },
+    {
+        "id":  "c3ba9d5d9d",
+        "category":  "Histórias Curiosas",
+        "title":  "Existe algo atrás da geladeira!!!",
+        "caption":  "Todo dia, às 3 da manhã, o cachorro latia pra geladeira 🐶\n\nParecia mania, até ele arranhar a porta de tanto insistir. Aí a luz piscou, veio um choro baixinho lá do fundo e apareceu uma portinha escondida.\n\nQuando o seu cachorro encara um canto vazio, você vai ver ou finge que não viu?\n\n#cachorro #mistério #suspense #históriaemocionante",
+        "video_url":  "https://github.com/Universonamochila/universo-na-mochila/releases/download/lote-02/c3ba9d5d9d.mp4"
+    },
+    {
+        "id":  "9ad308f60f",
+        "category":  "Histórias Curiosas",
+        "title":  "Esse elevador era assombrado",
+        "caption":  "O elevador parou no 13. O prédio só tem 12 andares 🛗\n\nNa primeira noite, um corredor escuro. Na segunda, alguém tossindo. Na terceira, uma porta com o nome dele na placa e a TV ligada lá dentro.\n\nVocê sairia do elevador ou apertava o térreo sem piscar?\n\n#terror #elevador #sobrenatural #históriadeterror",
+        "video_url":  "https://github.com/Universonamochila/universo-na-mochila/releases/download/lote-02/9ad308f60f.mp4"
+    },
+    {
+        "id":  "23003eeda0",
+        "category":  "Histórias Curiosas",
+        "title":  "Toda manhã uma caixa aparecia na minha porta",
+        "caption":  "Toda manhã aparecia uma caixa com algo que ele tinha perdido 📦\n\nUm guarda-chuva sumido há cinco anos, a chave da casa dos pais, uma carta. Na quinta ele passou a noite no sofá, esperando, e de manhã achou pegadas de lama.\n\nO que você queria encontrar dentro dessa caixa?\n\n#mistério #históriascurtas #histórias #suspense",
+        "video_url":  "https://github.com/Universonamochila/universo-na-mochila/releases/download/lote-02/23003eeda0.mp4"
+    },
+    {
+        "id":  "98914fdc1c",
+        "category":  "Ciência e Espaço",
+        "title":  "E Se alguém Explodisse Uma Bomba Atômica Na Lua? 🌕💥",
+        "caption":  "🌕 E se alguém explodisse uma bomba atômica na Lua?\n\nNos anos 50, militares chegaram a estudar a ideia. Na Lua não tem ar, então nada de barulho, fogo ou cogumelo, mas o chão derreteria e ela tremeria como um sino.\n\nManda pra quem tem curiosidade sobre o espaço.\n\n#lua #espaco #ciencia #curiosidades",
+        "video_url":  "https://github.com/Universonamochila/universo-na-mochila/releases/download/lote-02/98914fdc1c.mp4"
+    },
+    {
+        "id":  "6319f1f756",
+        "category":  "Ciência e Espaço",
+        "title":  "A Maior Estrela do Universo [4K] ☀️🌌",
+        "caption":  "☀️ Perto da maior estrela do universo, o Sol é só um grão de poeira\n\nUma hipergigante no lugar do Sol engoliria a Terra e chegaria até a órbita de Saturno. Um avião levaria mais de mil anos para dar a volta nela.\n\nSalva e manda pra quem ama espaço.\n\n#estrelas #universo #astronomia #ciencia",
+        "video_url":  "https://github.com/Universonamochila/universo-na-mochila/releases/download/lote-02/6319f1f756.mp4"
+    },
+    {
+        "id":  "c277df1f05",
+        "category":  "Ciência e Espaço",
+        "title":  "Caindo em Júpiter: Simulação [4K]🪐♃",
+        "caption":  "🪐 Caindo em Júpiter: não existe chão\n\nVocê atravessaria nuvens de amônia, relâmpagos e pressão cada vez maior, num oceano sem superfície. E nem o centro é sólido.\n\nTopa descer até onde der? Conta aqui.\n\n#jupiter #espaco #astronomia #curiosidades",
+        "video_url":  "https://github.com/Universonamochila/universo-na-mochila/releases/download/lote-02/c277df1f05.mp4"
+    },
+    {
+        "id":  "4bac7ca5c0",
+        "category":  "Ciência e Espaço",
+        "title":  "Em Urano Chove Diamante [4K]💎🪐",
+        "caption":  "💎 Em Urano chove diamante\n\nÉ o planeta mais frio do sistema solar, 224 graus abaixo de zero, e gira deitado. Lá no fundo, a pressão transforma carbono em diamante.\n\nManda pra quem vive pedindo uma joia.\n\n#urano #diamante #espaco #astronomia",
+        "video_url":  "https://github.com/Universonamochila/universo-na-mochila/releases/download/lote-02/4bac7ca5c0.mp4"
+    },
+    {
+        "id":  "ecce6aff16",
+        "category":  "Ciência e Espaço",
+        "title":  "A Lua Está Se Afastando da Terra [4K]🌕🌍",
+        "caption":  "🌕 A Lua está se afastando da Terra\n\nQuase 4 centímetros por ano, a velocidade em que a sua unha cresce. A culpa é do mar, e a Terra paga a conta com dias cada vez mais longos.\n\nManda pra quem ama astronomia.\n\n#lua #terra #astronomia #curiosidades",
+        "video_url":  "https://github.com/Universonamochila/universo-na-mochila/releases/download/lote-02/ecce6aff16.mp4"
+    },
+    {
+        "id":  "f8087bd596",
+        "category":  "Ciência e Espaço",
+        "title":  "E Se a Terra Fosse Feita De Ouro?🪙",
+        "caption":  "🪙 E se a Terra fosse feita de ouro?\n\nParece o sonho de qualquer um, mas a gravidade ia disparar e tudo que a gente conhece viraria um aperto. Beto, na praia, que o diga.\n\nVocê toparia essa troca? Responde aí.\n\n#ouro #terra #hipotese #ciencia",
+        "video_url":  "https://github.com/Universonamochila/universo-na-mochila/releases/download/lote-02/f8087bd596.mp4"
+    },
+    {
+        "id":  "56f4537745",
+        "category":  "Corpo Humano",
+        "title":  "A dor do sorvete é o cérebro congelando? 🍦",
+        "caption":  "Por que o sorvete gela a boca e a dor aparece na testa? 🍦\n\nO cérebro não está congelando, calma. O frio pega o céu da boca, um nervo manda o aviso e o recado chega no endereço errado.\n\nVocê come devagar ou sempre morde o sorvete e se arrepende?\n\n#sorvete #corpohumano #cérebro #curiosidades",
+        "video_url":  "https://github.com/Universonamochila/universo-na-mochila/releases/download/lote-02/56f4537745.mp4"
+    },
+    {
+        "id":  "1cd7a414dd",
+        "category":  "Corpo Humano",
+        "title":  "Cera de ouvido é sujeira? 👂",
+        "caption":  "Cera de ouvido não é sujeira, é o ouvido se cuidando 👂\n\nEla segura a poeira, hidrata a pele e vai saindo sozinha, feito esteira. Já o cotonete faz o contrário do que você pensa.\n\nSinceridade: você ainda usa cotonete lá dentro?\n\n#ouvido #corpohumano #cotonete #curiosidades",
+        "video_url":  "https://github.com/Universonamochila/universo-na-mochila/releases/download/lote-02/1cd7a414dd.mp4"
+    },
+    {
+        "id":  "34ee1edc61",
+        "category":  "Corpo Humano",
+        "title":  "Estalar os dedos dá artrite? 🖐️",
+        "caption":  "Um médico estalou só a mão esquerda por mais de 50 anos 🖐️\n\nEle queria saber se a história da artrite era verdade. E aquele POP nem é osso batendo, é uma bolha de gás dentro da junta.\n\nMarca quem estala os dedos o dia inteiro do seu lado.\n\n#corpohumano #estalarosdedos #mitosouverdades #ciência",
+        "video_url":  "https://github.com/Universonamochila/universo-na-mochila/releases/download/lote-02/34ee1edc61.mp4"
+    },
+    {
+        "id":  "c9c0af9be9",
+        "category":  "Corpo Humano",
+        "title":  "Não é a água que enruga seu dedo 🖐️",
+        "caption":  "Seu dedo enruga no banho porque o corpo manda 🛁\n\nNão é água entrando na pele. O sistema nervoso fecha os vasinhos da ponta do dedo, ela murcha e a pele dobra. Pra que serve? Aí os estudos ainda brigam.\n\nVocê é do banho de 5 minutos ou sai de lá parecendo uma uva passa?\n\n#corpohumano #banho #ciência #curiosidades",
+        "video_url":  "https://github.com/Universonamochila/universo-na-mochila/releases/download/lote-02/c9c0af9be9.mp4"
+    },
+    {
+        "id":  "23b159ede8",
+        "category":  "Corpo Humano",
+        "title":  "Olho vermelho na foto é o fundo do seu olho 📸",
+        "caption":  "Sabe aquele olho vermelho na foto? É o fundo do seu olho 📸\n\nNo escuro a pupila fica aberta, o flash entra de uma vez e bate numa camada cheia de vasos de sangue. Por isso algumas câmeras piscam antes do clique.\n\nPosta nos comentários a lembrança da sua pior foto com olho de vampiro.\n\n#fotografia #olhos #corpohumano #curiosidades",
+        "video_url":  "https://github.com/Universonamochila/universo-na-mochila/releases/download/lote-02/23b159ede8.mp4"
+    },
+    {
+        "id":  "3cca2e8d36",
+        "category":  "Corpo Humano",
+        "title":  "O Mounjaro não deixa todo mundo cego, mas a bula ganhou um aviso 👁️",
+        "caption":  "O Mounjaro ganhou um aviso novo na bula, e é sobre o olho 👁️\n\nÉ um problema raro no nervo, e os números mostram que está longe de cegar todo mundo. Perda de visão de repente é caso de médico na hora, e ninguém deve parar remédio por conta própria.\n\nManda pra quem viu a notícia e ficou assustado.\n\n#mounjaro #saúde #visão #informação",
+        "video_url":  "https://github.com/Universonamochila/universo-na-mochila/releases/download/lote-02/3cca2e8d36.mp4"
+    },
+    {
+        "id":  "eae84e5fb4",
+        "category":  "Geografia",
+        "title":  "Pra entrar nessa cidade, atravesse a pista ✈️",
+        "caption":  "✈️ Para entrar nessa cidade a pé, você atravessa a pista do aeroporto\n\nÉ Gibraltar, logo depois da fronteira com a Espanha. Quando um avião vai pousar, a rua fecha e todo mundo espera.\n\nVocê esperaria o avião passar? Responde aí.\n\n#gibraltar #aeroporto #viagem #curiosidades",
+        "video_url":  "https://github.com/Universonamochila/universo-na-mochila/releases/download/lote-02/eae84e5fb4.mp4"
+    },
+    {
+        "id":  "38d1914b2f",
+        "category":  "Geografia",
+        "title":  "Dá a volta na mesa e entra na Coreia do Norte 🇰🇷",
+        "caption":  "🇰🇷 Dá a volta na mesa e você entra na Coreia do Norte\n\nExiste uma sala que fica bem em cima da fronteira entre as duas Coreias. A linha passa no meio da sala e da mesa, com o sul de um lado e o norte do outro.\n\nVocê teria coragem de dar a volta? Responde aí.\n\n#coreia #fronteira #geografia #curiosidades",
+        "video_url":  "https://github.com/Universonamochila/universo-na-mochila/releases/download/lote-02/38d1914b2f.mp4"
+    },
+    {
+        "id":  "d1ebedebca",
+        "category":  "Geografia",
+        "title":  "A ponte prometida em 1903 que ainda não existe 🚤",
+        "caption":  "⛴️ A ponte prometida em 1903 que ainda não existe\n\nPara ir de Guajará-Mirim, em Rondônia, até a Bolívia, o jeito é pegar um barco pelo Rio Mamoré. A ponte entrou num acordo há mais de 100 anos e a obra só foi autorizada agora.\n\nVocê já fez uma travessia assim? Conta aqui.\n\n#guajaramirim #rondonia #bolivia #curiosidades",
+        "video_url":  "https://github.com/Universonamochila/universo-na-mochila/releases/download/lote-02/d1ebedebca.mp4"
+    },
+    {
+        "id":  "c71eb75139",
+        "category":  "Geografia",
+        "title":  "Atravessa a rua e o relógio pula uma hora 🕐",
+        "caption":  "🕐 Atravessa a rua e o relógio pula uma hora\n\nTem uma vila cortada ao meio entre Portugal e Espanha. De um lado é meio-dia, do outro já é uma da tarde, e o povo fala uma mistura das duas línguas.\n\nEm que horas você marcaria o almoço? Comenta.\n\n#portugal #espanha #fronteira #curiosidades",
+        "video_url":  "https://github.com/Universonamochila/universo-na-mochila/releases/download/lote-02/c71eb75139.mp4"
+    },
+    {
+        "id":  "001b771148",
+        "category":  "Geografia",
+        "title":  "Um passo e você sai desse país 🇻🇦",
+        "caption":  "🇻🇦 Um passo e você sai desse país\n\nNa Praça de São Pedro, uma linha branca no chão separa o Vaticano, o menor país do mundo, da Itália. Dá pra tirar foto com um pé em cada país.\n\nQual pé você deixaria em cada lado? Responde aí.\n\n#vaticano #italia #geografia #curiosidades",
+        "video_url":  "https://github.com/Universonamochila/universo-na-mochila/releases/download/lote-02/001b771148.mp4"
+    },
+    {
+        "id":  "bbcc003ba7",
+        "category":  "Geografia",
+        "title":  "Atravessa o canteiro e já é outro país 🇧🇷🇺🇾",
+        "caption":  "🇧🇷🇺🇾 Atravessa o canteiro e já é outro país\n\nNo Chuí, a fronteira passa no canteiro do meio da avenida, sem rio, sem ponte e sem posto. Um lado se chama Avenida Uruguai, o outro Avenida Brasil.\n\nJá atravessou uma fronteira a pé? Conta aqui.\n\n#chui #uruguai #fronteira #curiosidades",
+        "video_url":  "https://github.com/Universonamochila/universo-na-mochila/releases/download/lote-02/bbcc003ba7.mp4"
+    },
+    {
+        "id":  "69812a5d5e",
+        "category":  "E Se... e Outros Mundos",
+        "title":  "Se vc tivesse o modo criativo",
+        "caption":  "24 horas de modo criativo na vida real, o que você faria? 🧱\n\nBloco infinito, voar com dois pulinhos, nada te machuca e fome nem existe. Em um dia dava pra levantar uma cidade inteira.\n\nComenta a primeira coisa que você ia construir. Vale castelo, vale casa na praia.\n\n#minecraft #modocriativo #games #imaginação",
+        "video_url":  "https://github.com/Universonamochila/universo-na-mochila/releases/download/lote-02/69812a5d5e.mp4"
+    },
+    {
+        "id":  "0948fd5937",
+        "category":  "E Se... e Outros Mundos",
+        "title":  "Sempre que ela dava um mortal",
+        "caption":  "Cada mortal pra trás fazia o relógio voltar um minuto 🤸\n\nA Lia errou no show de talentos e foi voltando, voltando, até ficar perfeito. Só que, quando ela olhou pra plateia, tinha alguma coisa muito errada nas cadeiras.\n\nVocê voltaria no tempo pra consertar um erro ou deixaria quieto?\n\n#viagemnotempo #históriascurtas #mistério #animação",
+        "video_url":  "https://github.com/Universonamochila/universo-na-mochila/releases/download/lote-02/0948fd5937.mp4"
+    },
+    {
+        "id":  "fcf2b6b7eb",
+        "category":  "E Se... e Outros Mundos",
+        "title":  "Ele parou um terremoto no soco",
+        "caption":  "O chão tremeu, o Davi deu um murro e a cozinha parou 👊\n\nDepois foi a rua, depois a cidade inteira. A ideia é onda contra onda, igual fone que cancela ruído. Só que o braço dele já está pedindo socorro.\n\nSe viesse um de magnitude 9, você apostava no Davi?\n\n#terremoto #superpoderes #física #animação",
+        "video_url":  "https://github.com/Universonamochila/universo-na-mochila/releases/download/lote-02/fcf2b6b7eb.mp4"
+    },
+    {
+        "id":  "b99b4750f7",
+        "category":  "E Se... e Outros Mundos",
+        "title":  "E se o dia durasse só 20 minutos que nem no Minecraft",
+        "caption":  "Um dia de 20 minutos ia te jogar pra fora do planeta 🌍\n\nNo Minecraft funciona bonito. Aqui, com a Terra girando nessa velocidade, o problema nem seria o pôr do sol toda hora, seria o chão debaixo do seu pé.\n\nMarca aquele amigo que reclama que o dia tem pouca hora.\n\n#minecraft #planetaterra #física #curiosidades",
+        "video_url":  "https://github.com/Universonamochila/universo-na-mochila/releases/download/lote-02/b99b4750f7.mp4"
+    },
+    {
+        "id":  "3cf7f8e0a1",
+        "category":  "E Se... e Outros Mundos",
+        "title":  "E se uma criança andasse com armas",
+        "caption":  "Um menino de 8 anos achou uma arma na gaveta de casa ⚠️\n\nEle achou que era de brinquedo. O que fez diferença foram quatro passos que alguém ensinou antes: parar, não tocar, sair de perto e avisar um adulto.\n\nEnsina isso pra uma criança hoje e manda pra quem tem filho pequeno.\n\n#segurançainfantil #crianças #pais #família",
+        "video_url":  "https://github.com/Universonamochila/universo-na-mochila/releases/download/lote-02/3cf7f8e0a1.mp4"
+    },
+    {
+        "id":  "272d0e4f3d",
+        "category":  "E Se... e Outros Mundos",
+        "title":  "Controle que para o tempo",
+        "caption":  "Achou na rua um controle que pausa as pessoas ⏸️\n\nPausou o chefe gritando, o trânsito, o cachorro do vizinho. Vida perfeita, até ele tentar usar no meio de uma briga com a esposa.\n\nQuem você pausaria primeiro? Pode marcar, se tiver coragem.\n\n#casamento #casal #humor #históriascurtas",
+        "video_url":  "https://github.com/Universonamochila/universo-na-mochila/releases/download/lote-02/272d0e4f3d.mp4"
+    }
 ]
